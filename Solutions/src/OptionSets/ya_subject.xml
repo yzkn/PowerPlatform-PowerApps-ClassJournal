@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="ya_subject" localizedName="Subject" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <displaynames>
+    <displayname description="Subject" languagecode="1041" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1041" />
+  </Descriptions>
+  <options>
+    <option value="100000000" ExternalValue="">
+      <labels>
+        <label description="Foreign Language" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000001" ExternalValue="">
+      <labels>
+        <label description="Arithmetic" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000002" ExternalValue="">
+      <labels>
+        <label description="Japanese" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000003" ExternalValue="">
+      <labels>
+        <label description="Science" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000004" ExternalValue="">
+      <labels>
+        <label description="Social Studies" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000005" ExternalValue="">
+      <labels>
+        <label description="Living Environment Studies" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000006" ExternalValue="">
+      <labels>
+        <label description="Physical Education" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000007" ExternalValue="">
+      <labels>
+        <label description="Art and Handcraft" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000008" ExternalValue="">
+      <labels>
+        <label description="Home Economics" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000009" ExternalValue="">
+      <labels>
+        <label description="Music" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000010" ExternalValue="">
+      <labels>
+        <label description="Ethics" languagecode="1041" />
+      </labels>
+    </option>
+    <option value="100000011" ExternalValue="">
+      <labels>
+        <label description="Integrated Studies" languagecode="1041" />
+      </labels>
+    </option>
+  </options>
+</optionset>
