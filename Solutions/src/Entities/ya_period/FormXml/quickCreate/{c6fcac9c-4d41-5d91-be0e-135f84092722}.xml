@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{c6fcac9c-4d41-5d91-be0e-135f84092722}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="tab_1" id="{c0c5cc8a-ebb5-59b2-afaf-5556ce93c075}" IsUserDefined="0" locklevel="0" showlabel="true" expanded="true">
+          <labels><label description="時限の記録" languagecode="1041" /></labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section name="tab_1_column_1_section_1" id="{98476d00-2cfa-54b3-b31e-55c9bc721c49}" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="時限の記録" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{ee8dfb94-fce9-5931-b1ca-1dfa6972ef8e}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="時限" languagecode="1041" /></labels>
+                        <control id="ya_periodnumber" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="ya_periodnumber" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{70d53e8c-eed8-5106-94ab-e34c54d99a90}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="教科" languagecode="1041" /></labels>
+                        <control id="ya_subject" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_subject" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{27614a8f-2366-509a-bf83-3e824680e54f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="内容" languagecode="1041" /></labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3bb5d510-59e4-5e40-aaa5-90da68406543}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="担当" languagecode="1041" /></labels>
+                        <control id="ya_teacher" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_teacher" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{400d5c40-ec11-558a-ab97-c4d68dc5ec21}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="日誌" languagecode="1041" /></labels>
+                        <control id="ya_journal" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_journal" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="時限の記録の簡易作成" languagecode="1041" />
+    </LocalizedNames>
+  </systemform>
+</forms>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_ya_journal" />
+  <EntityRelationship Name="lk_ya_journal_createdby" />
+  <EntityRelationship Name="lk_ya_journal_modifiedby" />
+  <EntityRelationship Name="owner_ya_journal" />
+  <EntityRelationship Name="team_ya_journal" />
+  <EntityRelationship Name="user_ya_journal" />
+  <EntityRelationship Name="ya_period_ya_journal_ya_journal" />
+</EntityRelationships>
